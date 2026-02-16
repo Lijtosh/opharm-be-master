@@ -1,0 +1,5 @@
+/myenv
+*.pyc
+# Environment variables
+.env
+*.temp

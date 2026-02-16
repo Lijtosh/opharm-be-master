@@ -1,0 +1,128 @@
+[
+  {
+    "model": "inventory.unit",
+    "pk": 7,
+    "fields": {
+      "name": "Tablet/Pill",
+      "description": "single pill",
+      "is_base": false
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 8,
+    "fields": {
+      "name": "bottle",
+      "description": "",
+      "is_base": false
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 9,
+    "fields": {
+      "name": "box",
+      "description": "",
+      "is_base": false
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 10,
+    "fields": {
+      "name": "Strip",
+      "description": "",
+      "is_base": false
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 11,
+    "fields": {
+      "name": "sachet",
+      "description": "",
+      "is_base": false
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 12,
+    "fields": {
+      "name": "pill",
+      "description": null,
+      "is_base": true
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 13,
+    "fields": {
+      "name": "tablet",
+      "description": null,
+      "is_base": true
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 14,
+    "fields": {
+      "name": "bottle",
+      "description": null,
+      "is_base": true
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 15,
+    "fields": {
+      "name": "ml",
+      "description": null,
+      "is_base": true
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 16,
+    "fields": {
+      "name": "box",
+      "description": null,
+      "is_base": true
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 17,
+    "fields": {
+      "name": "carton",
+      "description": null,
+      "is_base": true
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 18,
+    "fields": {
+      "name": "tube",
+      "description": null,
+      "is_base": true
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 19,
+    "fields": {
+      "name": "sachet",
+      "description": null,
+      "is_base": true
+    }
+  },
+  {
+    "model": "inventory.unit",
+    "pk": 20,
+    "fields": {
+      "name": "packet",
+      "description": null,
+      "is_base": true
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "model": "suppliers.purchaseorderitem",
+    "pk": 1,
+    "fields": {
+      "purchase_order": 1,
+      "formulation": 1,
+      "quantity": 10,
+      "received_quantity": 10,
+      "unit_cost": "10.00",
+      "total_cost": "100.0000",
+      "expected_delivery": "2025-09-30",
+      "is_received": true
+    }
+  },
+  {
+    "model": "suppliers.purchaseorderitem",
+    "pk": 2,
+    "fields": {
+      "purchase_order": 2,
+      "formulation": 2,
+      "quantity": 10,
+      "received_quantity": 10,
+      "unit_cost": "45.15",
+      "total_cost": "451.5000",
+      "expected_delivery": "2025-03-28",
+      "is_received": true
+    }
+  },
+  {
+    "model": "suppliers.purchaseorderitem",
+    "pk": 3,
+    "fields": {
+      "purchase_order": 3,
+      "formulation": 2,
+      "quantity": 10,
+      "received_quantity": 10,
+      "unit_cost": "45.15",
+      "total_cost": "451.5000",
+      "expected_delivery": "2025-03-28",
+      "is_received": true
+    }
+  },
+  {
+    "model": "suppliers.purchaseorderitem",
+    "pk": 4,
+    "fields": {
+      "purchase_order": 4,
+      "formulation": 11,
+      "quantity": 1,
+      "received_quantity": 1,
+      "unit_cost": "98.30",
+      "total_cost": "98.3000",
+      "expected_delivery": "2025-04-04",
+      "is_received": true
+    }
+  },
+  {
+    "model": "suppliers.purchaseorderitem",
+    "pk": 5,
+    "fields": {
+      "purchase_order": 5,
+      "formulation": 5,
+      "quantity": 100,
+      "received_quantity": 100,
+      "unit_cost": "3.35",
+      "total_cost": "335.0000",
+      "expected_delivery": "2027-10-01",
+      "is_received": true
+    }
+  }
+]

@@ -1,0 +1,162 @@
+# Payment Gateway Service Credentials
+# ====================================
+# These credentials will be provided by the payment gateway service after app registration
+# Replace the placeholder values with actual credentials received from the payment gateway
+
+# OAuth Client Credentials (provided by payment gateway service)
+CLIENT_ID=your_client_id_here
+CLIENT_SECRET=your_client_secret_here
+
+# Payment Gateway Service URL (provided by payment gateway service)
+# This is where CheckoutSessionService authenticates for payment processing
+PAYMENT_GATEWAY_URL=https://payment-gateway.com
+
+# Webhook Secret Key (provided by payment gateway service - shown only once during registration)
+WEBHOOK_SECRET_KEY=your_webhook_secret_key_here
+
+# ====================================
+# Redis Configuration
+# ====================================
+
+# Redis Connection Settings
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_PASSWORD=your_redis_password_here
+REDIS_DB=0
+
+# Redis URLs with password (for Celery and Django)
+REDIS_URL=redis://:${REDIS_PASSWORD}@${REDIS_HOST}:${REDIS_PORT}/${REDIS_DB}
+CELERY_BROKER_URL=${REDIS_URL}
+CELERY_RESULT_BACKEND=${REDIS_URL}
+
+# Redis Cache Configuration
+REDIS_CACHE_DB=1
+REDIS_CACHE_URL=redis://:${REDIS_PASSWORD}@${REDIS_HOST}:${REDIS_PORT}/${REDIS_CACHE_DB}
+
+# Redis Channel Layer Configuration (for WebSockets)
+REDIS_CHANNEL_LAYER_DB=2
+REDIS_CHANNEL_LAYER_URL=redis://:${REDIS_PASSWORD}@${REDIS_HOST}:${REDIS_PORT}/${REDIS_CHANNEL_LAYER_DB}
+
+# ====================================
+# Django Settings
+# ====================================
+
+# Django Secret Key
+SECRET_KEY=your-django-secret-key-here
+
+# Debug Mode
+DEBUG=True
+
+# Allowed Hosts
+ALLOWED_HOSTS=localhost,127.0.0.1
+
+# Database Configuration
+DATABASE_URL=sqlite:///db.sqlite3
+
+# ====================================
+# External Authentication Settings
+# ====================================
+
+# External Auth Configuration (for Django OAuth2 authentication)
+# This is where Django authenticates users (separate from payment gateway)
+EXTERNAL_AUTH_URL=http://localhost:8000
+AUTH_USERINFO_URL=http://localhost:8000/api/v1/user/profile/
+AUTH_TOKEN_VERIFY_URL=http://localhost:8000/api/v1/auth/verify/
+AUTH_CLIENT_ID=your_auth_client_id_here
+AUTH_CLIENT_SECRET=your_auth_client_secret_here
+
+# OAuth Server Configuration
+OAUTH_SERVER_URL=http://localhost:8000
+
+# ====================================
+# Database Settings
+# ====================================
+
+# Database Configuration (SQLite for development, PostgreSQL for production)
+# For development, use SQLite:
+DB_ENGINE=django.db.backends.sqlite3
+DB_NAME=db.sqlite3
+
+# For production, use PostgreSQL:
+# DB_ENGINE=django_tenants.postgresql_backend
+# DB_NAME=pharmacy_db
+# DB_USER=pharmacy_user
+# DB_PASSWORD=pharmacy_password
+# DB_HOST=localhost
+# DB_PORT=5432
+
+# Required for Django settings (even with SQLite)
+DB_USER=pharmacy_user
+DB_PASSWORD=pharmacy_password
+DB_HOST=localhost
+DB_PORT=5432
+
+# ====================================
+# Payment Gateway Integration Settings
+# ====================================
+
+# Webhook URL for your microservice (update with your actual webhook URL)
+WEBHOOK_URL=https://your-service.com/webhooks/payments
+
+# Payment Gateway API Version
+PAYMENT_GATEWAY_API_VERSION=v1
+
+# Payment Gateway OAuth Scopes
+PAYMENT_GATEWAY_SCOPES=read_payments write_payments
+
+# ====================================
+# Security Settings
+# ====================================
+
+# CORS Settings
+CORS_ALLOWED_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
+
+# CSRF Settings
+CSRF_TRUSTED_ORIGINS=http://localhost:3000,http://127.0.0.1:3000,http://localhost:8001,http://127.0.0.1:8001
+
+# SSL/TLS Settings
+SECURE_SSL_REDIRECT=False
+SESSION_COOKIE_SECURE=False
+CSRF_COOKIE_SECURE=False
+
+# ====================================
+# Logging Configuration
+# ====================================
+
+# Log Level
+LOG_LEVEL=INFO
+
+# Log File
+LOG_FILE=logs/app.log
+
+# ====================================
+# Development Settings
+# ====================================
+
+# Development Server Port
+PORT=8001
+
+# Static Files
+STATIC_URL=/static/
+STATIC_ROOT=staticfiles/
+
+# Media Files
+MEDIA_URL=/media/
+MEDIA_ROOT=media/
+
+# ====================================
+# Instructions
+# ====================================
+# 
+# 1. Copy this file to .env: cp env_template.txt .env
+# 2. Replace the placeholder values above with actual credentials from the payment gateway service
+# 3. Never commit the .env file to version control (it should be in .gitignore)
+# 4. Keep your credentials secure and never share them
+# 5. Update the WEBHOOK_URL with your actual webhook endpoint URL
+# 6. Set appropriate values for Django settings based on your environment
+#
+# Example of actual credentials format:
+# CLIENT_ID=client_1234567890abcdef
+# CLIENT_SECRET=secret_abcdef1234567890
+# PAYMENT_GATEWAY_URL=https://api.payment-gateway.com
+# WEBHOOK_SECRET_KEY=whsec_1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef

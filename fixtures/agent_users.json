@@ -1,0 +1,242 @@
+[
+  {
+    "model": "users.user",
+    "pk": 7,
+    "fields": {
+      "email": "josephwaweru222@gmail.com",
+      "username": "+254700004952",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$xroo59zsoIvDccNiZj2EYA$wbema1BHQRn5fKKATcjLlkURiDcAISCjJCVl0RhYc4k=",
+      "last_login": null,
+      "created_at": "2024-12-23T16:53:18.761Z",
+      "updated_at": "2024-12-23T16:53:18.761Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 27,
+    "fields": {
+      "email": "simonmaina4927@gmail.com",
+      "username": "+254741557960",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$mUCMwacNGl0WRZJyCpjMih$xCyLL3zVjRSiHIMPNMSYlN73Q7BNg/8pA7ZDqBibBd4=",
+      "last_login": null,
+      "created_at": "2025-01-20T10:48:17.180Z",
+      "updated_at": "2025-01-20T10:48:17.180Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 34,
+    "fields": {
+      "email": "zillasam201@gmail.com",
+      "username": "07243697878",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$AJOuIln8grpCGvPTDhWs2e$FhvtK/ooIGGu0sILy5KFK/orMQT96e3VVyj8x71Ps+w=",
+      "last_login": null,
+      "created_at": "2025-02-04T10:04:21.685Z",
+      "updated_at": "2025-02-04T10:04:21.685Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 35,
+    "fields": {
+      "email": "tarubininews@gmail.com",
+      "username": "0700700700",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$MTlvZLoU50ylJNa5nbm16m$5jQhSKPyzZp13CuiSTXlTD3bD6+2JfQHBiwEvBoNM/k=",
+      "last_login": null,
+      "created_at": "2025-02-04T10:30:13.902Z",
+      "updated_at": "2025-02-04T10:30:13.902Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 36,
+    "fields": {
+      "email": "marekgrzesiak.22@gmail.com",
+      "username": "+48513954311",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$Tv16QI0y80sXrqrxYQQ44q$kAmLgy8/tmK9gtddyb8pT++Hb6iZbnWkGseQOpJypXM=",
+      "last_login": null,
+      "created_at": "2025-02-05T08:32:27.731Z",
+      "updated_at": "2025-02-05T08:32:27.731Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 37,
+    "fields": {
+      "email": "felixmuriithi14@gmail.com",
+      "username": "+254793289667",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$r5i904OhIlY16vxEi06qC5$iIkwbGt09GVZPZTHLnmFTR779X6rglDiDQSq2RfwjJA=",
+      "last_login": null,
+      "created_at": "2025-02-05T09:39:28.400Z",
+      "updated_at": "2025-02-05T09:39:28.400Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 38,
+    "fields": {
+      "email": "info@ohospital.co.ke",
+      "username": "+254722522103",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$uKlrPrUZgM5zFZM3OT4nfa$rf49kXpp5XZZqCCCS2PmJSskzBTQgZCLoWMh5XqHP8k=",
+      "last_login": null,
+      "created_at": "2025-02-05T12:13:01.093Z",
+      "updated_at": "2025-02-05T12:13:01.093Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 40,
+    "fields": {
+      "email": "info@ohospital.health",
+      "username": "+254708828285",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$8Hq54BlP6b8rsN6JvX7okR$si6u721XlGaRLOFZa/KF+EE94yimP2DkMGOocENJM88=",
+      "last_login": null,
+      "created_at": "2025-04-04T09:11:31.866Z",
+      "updated_at": "2025-04-04T09:11:31.866Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 42,
+    "fields": {
+      "email": "sapuro@jwas.com",
+      "username": "0785463258",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$Ysfr6PnhBNfyNyLhzx5Yzn$tZZCCcb7j/P1t8YVSo26UBGz+hctKc3MnXJps/T1RtY=",
+      "last_login": null,
+      "created_at": "2025-04-08T16:05:28.571Z",
+      "updated_at": "2025-04-08T16:05:28.571Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 43,
+    "fields": {
+      "email": "kaguamba92@gmail.com",
+      "username": "0704586964",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$ly69PBMp0rFvCh82Mbidot$UMIoL31OnPLPFVk7qNvhOx2itRyzubBLBhwp+2wFIgo=",
+      "last_login": null,
+      "created_at": "2025-05-01T22:57:16.687Z",
+      "updated_at": "2025-05-01T22:57:16.687Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 45,
+    "fields": {
+      "email": "dansonlee33@gmail.com",
+      "username": "0716255342",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$K3UuIZun9qf5ANrLgQTJnV$sOk1kt1WGX2s4uYIK3ENW+sAet90vcgHffhd47AzuNY=",
+      "last_login": null,
+      "created_at": "2025-05-02T11:22:04.567Z",
+      "updated_at": "2025-05-02T11:22:04.567Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 47,
+    "fields": {
+      "email": "fidel.nzuki@gmail.com",
+      "username": "0706466078",
+      "first_name": "",
+      "last_name": "",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "password": "pbkdf2_sha256$870000$PMeYvmSNVLTHFtkbNI3wEx$lo+1IXAOL9Zv3Ia3DQsyZX9ktuEygkbH9sLwlsrY04c=",
+      "last_login": null,
+      "created_at": "2025-05-17T10:28:47.475Z",
+      "updated_at": "2025-05-17T10:28:47.475Z",
+      "tenant": null,
+      "central_id": null,
+      "role": null
+    }
+  }
+]

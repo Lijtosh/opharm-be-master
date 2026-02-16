@@ -1,0 +1,97 @@
+[
+  {
+    "model": "inventory.purchase",
+    "pk": 1,
+    "fields": {
+      "medicine": 162,
+      "unit": 7,
+      "quantity": "10.00",
+      "transaction_type": "purchase",
+      "notes": "",
+      "created_at": "2025-03-27T17:52:06.042Z",
+      "created_by": 34,
+      "user": 34,
+      "supplier": 2,
+      "unit_price": "10.00",
+      "invoice_number": "ujj",
+      "batch_number": "initial",
+      "expiry_date": "2025-09-30"
+    }
+  },
+  {
+    "model": "inventory.purchase",
+    "pk": 2,
+    "fields": {
+      "medicine": 163,
+      "unit": 8,
+      "quantity": "10.00",
+      "transaction_type": "purchase",
+      "notes": "",
+      "created_at": "2025-03-28T09:05:36.346Z",
+      "created_by": 38,
+      "user": 38,
+      "supplier": 3,
+      "unit_price": "45.15",
+      "invoice_number": "1",
+      "batch_number": "1",
+      "expiry_date": "2025-03-28"
+    }
+  },
+  {
+    "model": "inventory.purchase",
+    "pk": 3,
+    "fields": {
+      "medicine": 163,
+      "unit": 8,
+      "quantity": "10.00",
+      "transaction_type": "purchase",
+      "notes": "",
+      "created_at": "2025-03-28T09:07:43.802Z",
+      "created_by": 38,
+      "user": 38,
+      "supplier": 4,
+      "unit_price": "45.15",
+      "invoice_number": "2",
+      "batch_number": "2",
+      "expiry_date": "2025-03-28"
+    }
+  },
+  {
+    "model": "inventory.purchase",
+    "pk": 4,
+    "fields": {
+      "medicine": 165,
+      "unit": 8,
+      "quantity": "1.00",
+      "transaction_type": "purchase",
+      "notes": "",
+      "created_at": "2025-04-04T08:54:21.099Z",
+      "created_by": 38,
+      "user": 38,
+      "supplier": 4,
+      "unit_price": "98.30",
+      "invoice_number": "f",
+      "batch_number": "f",
+      "expiry_date": "2025-04-04"
+    }
+  },
+  {
+    "model": "inventory.purchase",
+    "pk": 5,
+    "fields": {
+      "medicine": 839,
+      "unit": 13,
+      "quantity": "100.00",
+      "transaction_type": "purchase",
+      "notes": "",
+      "created_at": "2025-05-19T16:50:18.647Z",
+      "created_by": 51,
+      "user": 51,
+      "supplier": 8,
+      "unit_price": "3.35",
+      "invoice_number": "#097",
+      "batch_number": "2501135",
+      "expiry_date": "2027-10-01"
+    }
+  }
+]

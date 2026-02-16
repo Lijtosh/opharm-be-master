@@ -1,0 +1,842 @@
+[
+  {
+    "model": "inventory.category",
+    "pk": 3,
+    "fields": {
+      "name": "Antibiotic"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 4,
+    "fields": {
+      "name": "antibiotic"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 5,
+    "fields": {
+      "name": "contraceptives"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 6,
+    "fields": {
+      "name": "ANALGESIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 7,
+    "fields": {
+      "name": "General"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 8,
+    "fields": {
+      "name": "Antibiotics"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 9,
+    "fields": {
+      "name": "Pain Relief"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 10,
+    "fields": {
+      "name": "Cold & Flu"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 11,
+    "fields": {
+      "name": "Contraceptives"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 12,
+    "fields": {
+      "name": "Other"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 13,
+    "fields": {
+      "name": "LAXATIVES"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 14,
+    "fields": {
+      "name": "alpha blockers"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 15,
+    "fields": {
+      "name": "leukotrine receptor antagonist"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 16,
+    "fields": {
+      "name": "PREGNANCY TEST KIT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 17,
+    "fields": {
+      "name": "Antiacid"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 18,
+    "fields": {
+      "name": "Antihelmetic"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 19,
+    "fields": {
+      "name": "antihistamine"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 20,
+    "fields": {
+      "name": "ANTIHISTAMINE"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 21,
+    "fields": {
+      "name": "ANTIEMETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 22,
+    "fields": {
+      "name": "HIV TEST KITS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 23,
+    "fields": {
+      "name": "Anticonvulsants"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 24,
+    "fields": {
+      "name": "cough  syrup"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 25,
+    "fields": {
+      "name": "bronchodilator"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 26,
+    "fields": {
+      "name": "ANTIEMETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 27,
+    "fields": {
+      "name": "ANTICOAGULANT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 28,
+    "fields": {
+      "name": "ANTIHYPERTENSIVE"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 29,
+    "fields": {
+      "name": "ANTIVIRAL"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 30,
+    "fields": {
+      "name": "PPI INHIBITOR"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 31,
+    "fields": {
+      "name": "DIURETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 32,
+    "fields": {
+      "name": "ANTIMALARIA"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 33,
+    "fields": {
+      "name": "DRY cough syrup"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 34,
+    "fields": {
+      "name": "ANTIACIDS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 35,
+    "fields": {
+      "name": "anticonvulsants."
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 36,
+    "fields": {
+      "name": "ANTIEMETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 37,
+    "fields": {
+      "name": "ANTIACIDS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 38,
+    "fields": {
+      "name": "anti DM"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 39,
+    "fields": {
+      "name": "ANTIFUNGAL"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 40,
+    "fields": {
+      "name": "vitabiotics"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 41,
+    "fields": {
+      "name": "VITAMIN"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 42,
+    "fields": {
+      "name": "EYE OINT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 43,
+    "fields": {
+      "name": "COLD AND FLU/antiemetic"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 44,
+    "fields": {
+      "name": "CORTICOSTEROID"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 45,
+    "fields": {
+      "name": "ANTISEPTIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 46,
+    "fields": {
+      "name": "SUPPLIMENTS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 47,
+    "fields": {
+      "name": "ANTACID"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 48,
+    "fields": {
+      "name": "ANTIPYRETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 49,
+    "fields": {
+      "name": "SULFOCANT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 50,
+    "fields": {
+      "name": "MULTIVITAMIN"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 51,
+    "fields": {
+      "name": "TEST KITS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 52,
+    "fields": {
+      "name": "antifibrinolytic agent"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 53,
+    "fields": {
+      "name": "B vitamins"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 54,
+    "fields": {
+      "name": "ANTI-BPH"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 55,
+    "fields": {
+      "name": "ANTIBIOTIC/ANTIFUNGAL/ANTIPRURITIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 56,
+    "fields": {
+      "name": "ANTIDEPRESSANT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 57,
+    "fields": {
+      "name": "benzodiazepine"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 58,
+    "fields": {
+      "name": "ANTI (atopic dermatitis)"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 59,
+    "fields": {
+      "name": "probiotic"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 60,
+    "fields": {
+      "name": "steroid"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 61,
+    "fields": {
+      "name": "H PYLORI KIT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 62,
+    "fields": {
+      "name": "Joint And Muscular Pain Relief"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 63,
+    "fields": {
+      "name": "ANTIPSYCOTIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 64,
+    "fields": {
+      "name": "ANTI-DIARRHEA"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 65,
+    "fields": {
+      "name": "NSAIDs"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 66,
+    "fields": {
+      "name": "amoeba infections"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 67,
+    "fields": {
+      "name": "ANTI-ACNE"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 68,
+    "fields": {
+      "name": "ERECTILE DYSFUNTION"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 69,
+    "fields": {
+      "name": "ANTISEPTIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 70,
+    "fields": {
+      "name": "progestogens"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 71,
+    "fields": {
+      "name": "APPETITE BOOSTER"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 72,
+    "fields": {
+      "name": "gastric decontamination agent"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 73,
+    "fields": {
+      "name": "MOUTH WASH"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 74,
+    "fields": {
+      "name": "BURNS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 75,
+    "fields": {
+      "name": "FAMILY PLANNING"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 76,
+    "fields": {
+      "name": "LUBRICANT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 77,
+    "fields": {
+      "name": "BLOOD BOOSTER"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 78,
+    "fields": {
+      "name": "ANALGESIC/ANTIPYRETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 79,
+    "fields": {
+      "name": "ANTI DIARRHEA"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 80,
+    "fields": {
+      "name": "HYDRANT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 81,
+    "fields": {
+      "name": "ANTINFLAMATORY"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 82,
+    "fields": {
+      "name": "ANTIEMETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 83,
+    "fields": {
+      "name": "Beta-2adregernic receptor agonist"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 84,
+    "fields": {
+      "name": "PROTECTIVE"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 85,
+    "fields": {
+      "name": "5-ALPHA REDUCTASE INHIBITORS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 86,
+    "fields": {
+      "name": "ELECTROLITE REGULATOR"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 87,
+    "fields": {
+      "name": "ANTISPASMODIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 88,
+    "fields": {
+      "name": "blood thinner"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 89,
+    "fields": {
+      "name": "MUSCLE"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 90,
+    "fields": {
+      "name": "RELAXATION"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 91,
+    "fields": {
+      "name": "ANTIHEPILECTIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 92,
+    "fields": {
+      "name": "ANTICONVERSANT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 93,
+    "fields": {
+      "name": "ANTIHELMIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 94,
+    "fields": {
+      "name": "ANTIHYPERTENSIVE"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 95,
+    "fields": {
+      "name": "AZOLE"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 96,
+    "fields": {
+      "name": "DISCINFECTANT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 97,
+    "fields": {
+      "name": "MISCELLANEOUS TOPICAL AGENT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 98,
+    "fields": {
+      "name": "PROTON PUMP"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 99,
+    "fields": {
+      "name": "CALCIUM CHANNEL BROKERS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 100,
+    "fields": {
+      "name": "STOOL SOFTENER"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 101,
+    "fields": {
+      "name": "ANTI HBP"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 102,
+    "fields": {
+      "name": "ORAL HYPOGLCEMICS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 103,
+    "fields": {
+      "name": "ORAL DIABETIC DRUGS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 104,
+    "fields": {
+      "name": "VASODILATOR"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 105,
+    "fields": {
+      "name": "DCCB"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 106,
+    "fields": {
+      "name": "ANTIHISTAMINS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 107,
+    "fields": {
+      "name": "PERIPHERAL VASODILATOR"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 108,
+    "fields": {
+      "name": "HUMAN INSULIN"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 109,
+    "fields": {
+      "name": "ANTIPYRETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 110,
+    "fields": {
+      "name": "GLUCOCORTICOIDS"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 111,
+    "fields": {
+      "name": "ELECTROLYTE"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 112,
+    "fields": {
+      "name": "NEURO SUPLIMENT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 113,
+    "fields": {
+      "name": "ANTICOAGULANT"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 114,
+    "fields": {
+      "name": "COLD AND FLU ANTIHEMETIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 115,
+    "fields": {
+      "name": "ANTIBIOTIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 116,
+    "fields": {
+      "name": "ANTISPASMODIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 117,
+    "fields": {
+      "name": "ANTISCABIC"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 118,
+    "fields": {
+      "name": "ORAL DEHYDRATOR"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 119,
+    "fields": {
+      "name": "ANTICOLLESTROL"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 120,
+    "fields": {
+      "name": "xanthine oxidase inhibitor"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 121,
+    "fields": {
+      "name": "antiallergic"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 122,
+    "fields": {
+      "name": "ANTICHOLESTEROL"
+    }
+  }
+]

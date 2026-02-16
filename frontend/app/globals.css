@@ -1,0 +1,33 @@
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 3.6%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 0 0% 3.6%;
+    --foreground: 0 0% 98%;
+  }
+}
+
+* {
+  @apply border-gray-200 dark:border-gray-800;
+}
+
+body {
+  @apply bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-50;
+}
+
+a {
+  @apply text-blue-600 dark:text-blue-400 hover:underline;
+}
+
+button {
+  @apply transition-colors;
+}
+
+input,
+textarea,
+select {
+  @apply bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-50;
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "model": "core.role",
+    "pk": "admin",
+    "fields": {
+      "display_name": "Administrator",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.role",
+    "pk": "pharmacist",
+    "fields": {
+      "display_name": "Pharmacist",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.role",
+    "pk": "cashier",
+    "fields": {
+      "display_name": "Cashier",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.paymentmethod",
+    "pk": "cash",
+    "fields": {
+      "display_name": "Cash",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.paymentmethod",
+    "pk": "mpesa",
+    "fields": {
+      "display_name": "Mpesa",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.paymentmethod",
+    "pk": "o-till",
+    "fields": {
+      "display_name": "OTill",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.inventorytransactiontype",
+    "pk": "purchase",
+    "fields": {
+      "description": "Purchase Order Receipt",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.inventorytransactiontype",
+    "pk": "sale",
+    "fields": {
+      "description": "Sale Transaction",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.alerttype",
+    "pk": "low_stock",
+    "fields": {
+      "description": "Low Stock Alert",
+      "is_active": true
+    }
+  },
+  {
+    "model": "core.alerttype",
+    "pk": "expiring",
+    "fields": {
+      "description": "Expiring Stock Alert",
+      "is_active": true
+    }
+  }
+]

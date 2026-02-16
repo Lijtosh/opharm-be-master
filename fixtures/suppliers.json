@@ -1,0 +1,74 @@
+[
+  {
+    "model": "inventory.supplier",
+    "pk": 2,
+    "fields": {
+      "user": 34,
+      "name": "Pas",
+      "contact_info": "oihoion@jko.ko"
+    }
+  },
+  {
+    "model": "inventory.supplier",
+    "pk": 3,
+    "fields": {
+      "user": 38,
+      "name": "Nila",
+      "contact_info": "Lucy"
+    }
+  },
+  {
+    "model": "inventory.supplier",
+    "pk": 4,
+    "fields": {
+      "user": 38,
+      "name": "Transwide",
+      "contact_info": "Alfred"
+    }
+  },
+  {
+    "model": "inventory.supplier",
+    "pk": 5,
+    "fields": {
+      "user": 41,
+      "name": "Nila",
+      "contact_info": "Lucy"
+    }
+  },
+  {
+    "model": "inventory.supplier",
+    "pk": 6,
+    "fields": {
+      "user": 41,
+      "name": "Transwide",
+      "contact_info": "Walter"
+    }
+  },
+  {
+    "model": "inventory.supplier",
+    "pk": 7,
+    "fields": {
+      "user": 41,
+      "name": "Philmed",
+      "contact_info": "Lavenda"
+    }
+  },
+  {
+    "model": "inventory.supplier",
+    "pk": 8,
+    "fields": {
+      "user": 51,
+      "name": "OHospital",
+      "contact_info": "0708828285"
+    }
+  },
+  {
+    "model": "inventory.supplier",
+    "pk": 9,
+    "fields": {
+      "user": 51,
+      "name": "philmed",
+      "contact_info": "0700063708"
+    }
+  }
+]

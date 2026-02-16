@@ -1,0 +1,114 @@
+[
+  {
+    "model": "agent.agent",
+    "pk": 3,
+    "fields": {
+      "user": 34,
+      "location": "momb",
+      "specialization": "vanim",
+      "opening_time": "01:04:00",
+      "closing_time": "13:04:00",
+      "contact_person": "me",
+      "accepted_contract": true,
+      "license_image": ""
+    }
+  },
+  {
+    "model": "agent.agent",
+    "pk": 6,
+    "fields": {
+      "user": 37,
+      "location": "Nairobi",
+      "specialization": "Labtech",
+      "opening_time": "07:00:00",
+      "closing_time": "19:00:00",
+      "contact_person": "0793289667",
+      "accepted_contract": true,
+      "license_image": ""
+    }
+  },
+  {
+    "model": "agent.agent",
+    "pk": 7,
+    "fields": {
+      "user": 41,
+      "location": "Witeithie",
+      "specialization": "Pharmacist",
+      "opening_time": "09:00:00",
+      "closing_time": "21:00:00",
+      "contact_person": "+254708828285",
+      "accepted_contract": true,
+      "license_image": "pharm_licenses/incopration_certificate.pdf"
+    }
+  },
+  {
+    "model": "agent.agent",
+    "pk": 10,
+    "fields": {
+      "user": 42,
+      "location": "mombasa",
+      "specialization": "Zaks",
+      "opening_time": null,
+      "closing_time": null,
+      "contact_person": null,
+      "accepted_contract": false,
+      "license_image": ""
+    }
+  },
+  {
+    "model": "agent.agent",
+    "pk": 11,
+    "fields": {
+      "user": 43,
+      "location": null,
+      "specialization": null,
+      "opening_time": null,
+      "closing_time": null,
+      "contact_person": null,
+      "accepted_contract": false,
+      "license_image": ""
+    }
+  },
+  {
+    "model": "agent.agent",
+    "pk": 12,
+    "fields": {
+      "user": 45,
+      "location": null,
+      "specialization": null,
+      "opening_time": null,
+      "closing_time": null,
+      "contact_person": null,
+      "accepted_contract": false,
+      "license_image": ""
+    }
+  },
+  {
+    "model": "agent.agent",
+    "pk": 13,
+    "fields": {
+      "user": 49,
+      "location": "Witeithie",
+      "specialization": "Pharmacist",
+      "opening_time": "08:00:00",
+      "closing_time": "17:00:00",
+      "contact_person": "0722522103",
+      "accepted_contract": true,
+      "license_image": "pharm_licenses/incopration_certificate_3dyrlfB.pdf"
+    }
+  },
+  {
+    "model": "agent.agent",
+    "pk": 15,
+    "fields": {
+      "user": 51,
+      "location": null,
+      "specialization": null,
+      "opening_time": null,
+      "closing_time": null,
+      "contact_person": null,
+      "accepted_contract": true,
+      "license_image": "pharm_licenses/Mogulh_Django_Resume_Lulwanda.pdf"
+    }
+  }
+]
